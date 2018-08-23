@@ -6,8 +6,5 @@ The application allows users to create their own personal accounts. If the authe
 
 ## An overview of the sections we've completed so far
 
-### Version 1.0
-So far we have the login, sign up features. The user can create a new account, following our signup flow which will validate username so that each username is unique and is a Witsie, then it'll allow the user to create a password if an account doesn't exist for the username. If the username exists, the user will able to log in.
 
-After a successful login, students will be taken to add the request view and the coordinator will be taken to a view that'll show them requests from students. The students will be able to submit a request to the coordinator to register for a course, and the coordinators can view these requests (only the ones sent to them). 
 
