@@ -11,5 +11,9 @@ So far we have the login, sign up features. The user can create a new account, f
 
 After a successful login, students will be taken to a view that allows them to upload a from(concession form) and the coordinator will be taken to a view that'll show them requests from students.  
 
+## 4+1 View model
+
+### Deployment View
+
 
 
