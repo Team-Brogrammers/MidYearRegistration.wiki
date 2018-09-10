@@ -14,6 +14,6 @@ After a successful login, students will be taken to a view that allows them to u
 ## 4+1 View model
 
 ### Deployment View
-
+![Deployment View Diagram](https://ibb.co/kM7LVU)
 
 
