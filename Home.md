@@ -16,4 +16,6 @@ After a successful login, students will be taken to a view that allows them to u
 ### Deployment View
 [![Deployment.jpg](https://s15.postimg.cc/gb9apf9uz/Deployment.jpg)](https://postimg.cc/image/isl1wotrb/)
 
+Our mobile application is deployed on Android OS (SDK versions 22 - 27). The app communicates with the Firebase server in order to perform authentication, access the database, and access the necessary files. 
+
 
