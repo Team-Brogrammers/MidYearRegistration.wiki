@@ -18,4 +18,7 @@ After a successful login, students will be taken to a view that allows them to u
 
 Our mobile application is deployed on Android OS (SDK versions 22 - 27). The app communicates with the Firebase server in order to perform authentication, access the database, and access the necessary files. 
 
+### Logical View
+![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Logical%20View%20(1).png)
 
+The diagram above shows how our mobile application is decomposed into its constituent modules. These modules help us understand the functionality in the subsystem. This diagram is illustrated using the "Use Cases"
