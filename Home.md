@@ -21,4 +21,4 @@ Our mobile application is deployed on Android OS (SDK versions 22 - 27). The app
 ### Logical View
 ![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Logical%20View%20(1).png)
 
-The diagram above shows how our mobile application is decomposed into its constituent modules. These modules help us understand the functionality in the subsystem. This diagram is illustrated using the "Use Cases"
+The diagram above shows how our mobile application is decomposed into its constituent modules. These modules help us understand the functionality of the subsystem. This diagram is illustrated using the "Use Cases"
