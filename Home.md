@@ -21,9 +21,7 @@ Our mobile application is deployed on Android OS (SDK versions 22 - 27). The app
 ### Logical View
 ![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Logical%20View%20(1).png)
 
-### Process View
-![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20final.png)
-
-
-
 The diagram above shows how our mobile application is decomposed into its constituent modules. These modules help us understand the functionality of the subsystem. This diagram is illustrated using the "Use Cases"
+
+### Process View
+![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20Diagram%20final.png)
