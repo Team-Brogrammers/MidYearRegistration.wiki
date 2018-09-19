@@ -26,17 +26,17 @@ The diagram above shows how our mobile application is decomposed into its consti
 ### Process View
 ![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20Diagram%20final.png)
 
-## Scenarios
+### Scenarios
 
 This section is described with the help of our user stories that are listed under our project on taiga.io
 
-## Description of each Viewpoint
+### Description of each Viewpoint
 
-# Login Page
+#### Login Page
 
 This view allows users to login with their registered email and password into the application. It provides a link to the signup page for unregistered users and it also provides an option to recover password for registered users who happen to forget their passwords.
 
-# Signup Page
+#### Signup Page
 
 
 
