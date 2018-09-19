@@ -44,4 +44,4 @@ This view enables unregistered users to create an account using their email and 
 
 
 ### Implementation View
-![](https://github.com/Team-Brogrammers/Diagrams/blob/master/ImplementationViewx.png)
+![](https://github.com/Team-Brogrammers/Diagrams/blob/master/ImplementationViewx%20(1) .png)
