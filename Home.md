@@ -33,11 +33,13 @@ This section is described with the help of our user stories that are listed unde
 ### Description of each Viewpoint
 #### Login Page
 
-This view allows users to login with their registered email and password into the application. It provides a link to the signup page for unregistered users and it also provides an option to recover password for registered users who happen to forget their passwords.
+This view allows users to login with their registered email and password into the application. If the user is a coordinator they are sent to View Accessions Page or if they are a student, they are sent to Student Upload page. It provides a link to the signup page for unregistered users and it also provides an option to recover password for registered users who happen to forget their passwords.
 
 #### Signup Page
 
-This page 
+This view enables unregistered users to create an account using their email and password, and they indicate whether they are a student or a coordinator with a use of a checkbox. After successfully registering, the user is sent to View Accession page if they a coordinator and Student upload if they are a student.
+
+#### Student Upload
 
 
 
