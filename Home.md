@@ -39,9 +39,17 @@ This view allows users to login with their registered email and password into th
 
 This view enables unregistered users to create an account using their email and password, and they indicate whether they are a student or a coordinator with a use of a checkbox. After successfully registering, the user is sent to View Accession page if they a coordinator and Student upload if they are a student.
 
-#### Student Upload
+#### View Concessions Page
 
+The coordinator can view available concession requests from students on this page. It provides the student number along with the concession form of the student. The coordinator can logout of the app from this view.
 
+#### Add Concession Page
+
+This view enables students to convert their form which is initially in a form of an image into a PDF file which is then saved to the internal storage of their device. The student is then sent to the Submit Concession form view with a click of a next button. The student can logout of the app from this view.
+
+#### Submit Concession Form Page
+
+This view enables a student to select the PDF file that is created from the Add Concession view. It also provides a preview of the PDF file. The view enables a student to send their PDF to the database to be viewed by the coordinator.
 
 ### Implementation View
 ![](https://github.com/Team-Brogrammers/Diagrams/blob/master/ImplementationViewx%20(1).png)
