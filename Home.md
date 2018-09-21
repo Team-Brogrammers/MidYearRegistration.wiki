@@ -23,6 +23,41 @@ Our mobile application is deployed on Android OS (SDK versions 22 - 27). The app
 
 The diagram above shows how our mobile application is decomposed into its constituent modules. These modules help us understand the functionality of the subsystem. This diagram is illustrated using the "Use Cases"
 
+Below is a break down of how the use cases interact or relate to one another.
+
+### New Account
+As a student or course coordinator you should be able to create a new account only once. Using your valid student or work email and password with at least 4 characters.
+
+### Login
+Our mobile application allows registered users to login.
+
+### Verify Email & Verify Password
+These method works as their names suggests. They verify the users' email and  the password. If the credentials are valid, then the users are allowed to continue using the app.
+
+### Available Courses
+This method is available to both users. It allows the student to view the courses that they are allowed to register for. The course coordinator can see all the list of majors based on each level of study.
+
+### Online Registration
+This method is only accessed by the student. It allows the student to register online for the courses they wish to be enrolled on.
+
+### Pre and Co Requisites
+This method is used to check whether the student meets all the requirements before registering for a new course.
+
+### Apply for Complicated Request
+This method is accessed by the student user. It is triggered when the student does not meet some of the minimum requirements for the course they want to take. The request will be made to the course coordinator.
+
+### View Concessions
+This method is accessed by the course coordinator; it allows the course coordinator to view the concessions that were previously given to the student if there are any.
+
+### Reply to Complicated Request
+This method is only available to the course coordinator. It allows the course coordinator to respond to the request that was made by the student. The message will be sent directly to the student.
+
+### Online Registration Approval
+This method is only available to the course coordinator. The method allows the course coordinator to approve the student's online registration after considering everything.
+
+### Sign out
+This method is accessible to all the users of the mobile application. It allows them to log out from the mobile app. 
+
 ### Process View
 ![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20Diagram%20final.png)
 
