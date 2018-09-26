@@ -47,7 +47,7 @@ This method is accessed by the course coordinator; it allows the course coordina
 This method is accessible to all the users of the mobile application. It allows them to log out from the mobile app. 
 
 ### Process View
-![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20Diagram%20final.png)
+![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20Diagram%20final(1).png)
 
 ### Scenarios
 
