@@ -72,4 +72,9 @@ This view enables students to convert their form which is initially in a form of
 This view enables a student to select the PDF file that is created from the Add Concession view. It also provides a preview of the PDF file. The view enables a student to send their PDF to the database to be viewed by the coordinator.
 
 ### Implementation View
+The component diagram below shows the interfaces that the firebase server provides to the application and how each class in the application is dependent on them.
+
 ![](https://github.com/Team-Brogrammers/Diagrams/blob/master/ImplementationVieww.png)
+
+The application features one main package and other packages are imported with the assistance of Gradle. For more 
+information view the source code and file structure
