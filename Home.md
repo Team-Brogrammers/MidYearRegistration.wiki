@@ -49,11 +49,8 @@ This method is accessible to all the users of the mobile application. It allows 
 ### Process View
 ![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20Diagram%20final1.png)
 
-### Scenarios
-
 This section is described with the help of our user stories that are listed under our project on taiga.io
 
-### Description of each Viewpoint
 #### Login Page
 
 This view allows users to login with their registered email and password into the application. If the user is a coordinator they are sent to View Accessions Page or if they are a student, they are sent to Student Upload page. It provides a link to the signup page for unregistered users and it also provides an option to recover password for registered users who happen to forget their passwords.
