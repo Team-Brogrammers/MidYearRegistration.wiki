@@ -9,7 +9,7 @@ The application allows users to create their own personal accounts. If the authe
 ### Version 1.0
 So far we have the login, sign up features. The user can create a new account, following our signup flow which will validate username so that each username is unique, then it'll allow the user to create a password if an account doesn't exist for the username. If the username exists, the user will able to log in.
 
-After a successful login, students will be taken to a view that allows them to upload a from(concession form) and the coordinator will be taken to a view that'll show them requests from students.  
+After a successful login, students will be taken to a view that allows them to upload a form(concession form) and the coordinator will be taken to a view that'll show them requests from students.  
 
 ## "4+1" View model
 
