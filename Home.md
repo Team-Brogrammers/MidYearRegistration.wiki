@@ -1,4 +1,4 @@
-![Logical View](https://github.com/Team-Brogrammers/Diagrams/blob/master/Logical%20view.png)# What are we doing in our project?
+# What are we doing in our project?
 In this project, we are creating an android application that helps Wits course coordinators deal with students who want to register for a course in the middle of the year, the application allows the student to send a request to the coordination, the coordinator receives the request, deals with it, and then send back a response to the student.
 
 ## How the application works?
@@ -19,7 +19,7 @@ After a successful login, students will be taken to a view that allows them to u
 Our mobile application is deployed on Android OS (SDK versions 22 - 27). The app communicates with the Firebase server in order to perform authentication, access the database, and access the necessary files. 
 
 ### Logical View
-![Logical View diagram](https://github.com/Team-Brogrammers/Diagrams/blob/master/Logical%20view.png)
+![Logical View](https://github.com/Team-Brogrammers/Diagrams/blob/master/Logical%20view.png)
 
 The diagram above shows how our mobile application is decomposed into its constituent modules. These modules help us understand the functionality of the subsystem. This diagram is illustrated using the "Use Cases"
 
