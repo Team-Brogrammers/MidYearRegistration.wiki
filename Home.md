@@ -4,12 +4,14 @@ In this project, we are creating an android application that helps Wits course c
 ## How the application works?
 The application allows users to create their own personal accounts. If the authenticated user is a student, they'll see an option that allows them to fill in details about them and upload a form, and then send a request to the coordinator of a course they want to register. If the authenticated user is a coordinator, they'll see all students requests sent to them if there are any sent to them. The coordinator would consider the request, decide whether to register the student or not and then send a response with an option of adding a comment to the student.
 
-## An overview of the sections we've completed so far
+## Overview of the sections completed
 
 ### Version 1.0
 So far we have the login, sign up features. The user can create a new account, following our signup flow which will validate username so that each username is unique, then it'll allow the user to create a password if an account doesn't exist for the username. If the username exists, the user will able to log in.
 
-After a successful login, students will be taken to a view that allows them to upload a form(concession form) and the coordinator will be taken to a view that'll show them requests from students.  
+After a successful login, students will be taken to a view that allows them to upload a form(concession form) and the coordinator will be taken to a view that'll show them requests from students. 
+
+### Version 1.2 
 
 ## "4+1" View model
 
@@ -59,20 +61,28 @@ Allows users to create an account using their Wits email address
 Provides a UI for users to reset their password, by filling in an email field, it then sends a password reset request to the server, which in turn, triggers a reset password email to be sent to the user.
 
 #### StudentMenuActivity
+Provides a UI for student users to view menu options from which they can select whichever item suites their need at the time
 
 #### CoordinatorMenuActivity
+Provides a UI for coordinator users to view menu options from which they can select whichever item suites their need at the time
 
 #### StudentUpload
+This class enables the student to upload or take a picture of their concession form, convert it to a pdf
 
 #### UploadActivity
+This class enbles the user to select the converted pdf from StudentUpload, and then sends it to the database
 
 #### MainActivity
+This class provides the UI to view a list of all concessions submitted by students
 
 #### ViewConcessionActivity
+This class enables the user[coordinator] to view a student's concession request form in detail and download it 
 
 #### CoordinatorUploadActivity
+This class enables the coordinator to take a picture of a student's  concession form and convert it to a pdf form
 
 #### CoordinatorUploadPdf
+This class enables the coordinator to select the converted pdf from CoordinatorUploadActivity, and saves the pdf to the repository
 
 ### Process View
 ![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20Diagram%20final2.png)
