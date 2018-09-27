@@ -49,9 +49,30 @@ This method is accessible to all the users of the mobile application. It allows 
 The MidYearRegistration platform is divided into layers based on the N-tier architecture. It has three main layers, namely: the Client/Presentation layer, the Business Layer and the Technical Services Layers.
 ![](https://github.com/Team-Brogrammers/Diagrams/blob/master/ClassDiagram.png)
 
-#LoginActivity
+###LoginActivity
 provides a UI that enables the user to sign into the system through various methods.
 
+###SignUpActvity
+Allows users to create an account using their Wits email address
+
+###PasswordResetActivity
+Provides a UI for users to reset their password, by filling in an email field, it then sends a password reset request to the server, which in turn, triggers a reset password email to be sent to the user.
+
+###StudentMenuActivity
+
+###CoordinatorMenuActivity
+
+###StudentUpload
+
+###UploadActivity
+
+###MainActivity
+
+###ViewConcessionActivity
+
+###CoordinatorUploadActivity
+
+###CoordinatorUploadPdf
 
 ### Process View
 ![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20Diagram%20final2.png)
