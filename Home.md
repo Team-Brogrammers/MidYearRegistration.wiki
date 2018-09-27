@@ -1,4 +1,4 @@
-# What are we doing in our project?
+![Logical View](https://github.com/Team-Brogrammers/Diagrams/blob/master/Logical%20view.png)# What are we doing in our project?
 In this project, we are creating an android application that helps Wits course coordinators deal with students who want to register for a course in the middle of the year, the application allows the student to send a request to the coordination, the coordinator receives the request, deals with it, and then send back a response to the student.
 
 ## How the application works?
