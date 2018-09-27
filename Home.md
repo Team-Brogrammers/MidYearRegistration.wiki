@@ -11,28 +11,27 @@ So far we have the login, sign up features. The user can create a new account, f
 
 After a successful login, students will be taken to a view that allows them to upload a from(concession form) and the coordinator will be taken to a view that'll show them requests from students.  
 
-## 4+1 View model
+## "4+1" View model
 
 ### Deployment View
 ![Deployment.png](https://github.com/Team-Brogrammers/Diagrams/blob/master/Deployment.png)
 
 Our mobile application is deployed on Android OS (SDK versions 22 - 27). The app communicates with the Firebase server in order to perform authentication, access the database, and access the necessary files. 
 
-### Logical View
-![Logical View](https://github.com/Team-Brogrammers/Diagrams/blob/master/Logical%20view.png)
-
+### Logical View [User Stories]
 The diagram above shows how our mobile application is decomposed into its constituent modules. These modules help us understand the functionality of the subsystem. This diagram is illustrated using the "Use Cases"
+![Logical View](https://github.com/Team-Brogrammers/Diagrams/blob/master/Logical%20view.png)
 
 Below is a break down of how the use cases interact or relate to one another.
 
 #### New Account
-As a student or course coordinator you should be able to create a new account only once. Using your valid student or work email and password with at least 4 characters.
+As a student or course coordinator, you should be able to create a new account only once. Using your valid student or work email and password with at least 4 characters.
 
 #### Login
 Our mobile application allows registered users to login.
 
 #### Verify Email & Verify Password
-These method works as their names suggests. They verify the users' email and  the password. If the credentials are valid, then the users are allowed to continue using the app.
+These method works as their names suggest. They verify the users' email and the password. If the credentials are valid, then the users are allowed to continue using the app.
 
 #### Add Course
 This method is available to the course coordinator. It allows the coordinator to add the course to which they are they are the coordinator for.
@@ -45,6 +44,14 @@ This method is accessed by the course coordinator; it allows the course coordina
 
 #### Sign out
 This method is accessible to all the users of the mobile application. It allows them to log out from the mobile app. 
+
+### Logical View [Classes]
+The MidYearRegistration platform is divided into layers based on the N-tier architecture. It has three main layers, namely: the Client/Presentation layer, the Business Layer and the Technical Services Layers.
+![](https://github.com/Team-Brogrammers/Diagrams/blob/master/ClassDiagram.png)
+
+#LoginActivity
+provides a UI that enables the user to sign into the system through various methods.
+
 
 ### Process View
 ![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20Diagram%20final2.png)
