@@ -74,7 +74,7 @@ This view enables a student to select the PDF file that is created from the Add 
 ### Implementation View
 The component diagram below shows the interfaces that the firebase server provides to the application and how each class in the application is dependent on them.
 
-![](https://github.com/Team-Brogrammers/Diagrams/blob/master/ImplementationVieww.png)
+![](https://github.com/Team-Brogrammers/Diagrams/blob/master/ImplementationViewwxx.png)
 
 The application features one main package and other packages are imported with the assistance of Gradle. For more 
 information view the source code and file structure
