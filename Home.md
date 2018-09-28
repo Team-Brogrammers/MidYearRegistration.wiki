@@ -89,7 +89,7 @@ This class enables the coordinator to take a picture of a student's  concession 
 This class enables the coordinator to select the converted pdf from CoordinatorUploadActivity, and saves the pdf to the repository
 
 ### Process View
-![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20Diagram%20final2.png)
+![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20Diagram%20final4.png)
 
 This section is described with the help of our user stories that are listed under our project on taiga.io
 
