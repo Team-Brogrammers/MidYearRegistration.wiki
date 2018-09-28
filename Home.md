@@ -11,8 +11,12 @@ So far we have the login, sign up features. The user can create a new account, f
 
 After a successful login, students will be taken to a view that allows them to upload a form(concession form) and the coordinator will be taken to a view that'll show them requests from students. 
 
-### Version 1.2 
+### Version 1.1
+In this updated version of our mobile application, we have the following features: 
 
+The course coordinator is now able to add courses he/she is responsible for; view the student concessions and upload the student registration form.
+ 
+The student can now successfully apply for the concession.
 ## "4+1" View model
 
 ### Deployment View
