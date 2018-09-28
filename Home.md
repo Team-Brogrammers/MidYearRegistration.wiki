@@ -97,6 +97,12 @@ This view allows users to login with their registered email and password into th
 
 This view enables unregistered users to create an account using their email and password, and they indicate whether they are a student or a coordinator with a use of a checkbox. After successfully registering, the user is sent to View Accession page if they a coordinator and Student upload if they are a student.
 
+#### StudentMenuActivity
+This page provides a UI for student users to view menu options from which they can select whichever item suites their need at the time
+
+#### CoordinatorMenuActivity
+This page provides a UI for coordinator users to view menu options from which they can select whichever item suites their need at the time
+
 #### View Concessions Page
 
 The coordinator can view available concession requests from students on this page. It provides the student number along with the concession form of the student. The coordinator can logout of the app from this view.
