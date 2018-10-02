@@ -3,19 +3,20 @@ In this project, we are creating an android application that helps Wits course c
 
 ## How the application works?
 The application allows users to create their own personal accounts. If the authenticated user is a student, they'll see an option that allows them to fill in details about them and upload a form, and then send a request to the coordinator of a course they want to register. If the authenticated user is a coordinator, they'll see all students requests sent to them if there are any sent to them. The coordinator would consider the request, decide whether to register the student or not and then send a response with an option of adding a comment to the student.
+***
 
 ## Overview of the sections completed
 
 ### Version 1.0
 So far we have the login, sign up features. The user can create a new account, following our signup flow which will validate username so that each username is unique, then it'll allow the user to create a password if an account doesn't exist for the username. If the username exists, the user will able to log in.
-
 After a successful login, students will be taken to a view that allows them to upload a form(concession form) and the coordinator will be taken to a view that'll show them requests from students. 
 
 ### Version 1.1
 In this updated version of our mobile application, we have the following features: 
 Users are can only use wits validated emails to create an account to use the application. Users now also have an improved UI for accessing available options using the cycle menu.
 The course coordinator is now able to add and update courses which they're responsible for. Students can now take a picture of their concession forms and upload it to the repository as a request to be registered for a particular course. The coordinator then views all those concessions. Thus the student can now successfully apply for the concession. The coordinator can also upload a student's concession form so that they can access it anytime they want.
- 
+***
+
 ## "4+1" View model
 
 ### Deployment View
@@ -27,13 +28,11 @@ Our mobile application is deployed on Android OS (SDK versions 22 - 27). The app
 The diagram above shows how our mobile application is decomposed into its constituent modules. These modules help us understand the functionality of the subsystem. This diagram is illustrated using the "Use Cases"
 ![Logical View](https://github.com/Team-Brogrammers/Diagrams/blob/master/Logical%20view.png)
 
-Below is a break down of how the use cases interact or relate to one another.
-
 #### New Account
 As a student or course coordinator, you should be able to create a new account only once. Using your valid student or work email and password with at least 4 characters.
 
 #### Login
-Our mobile application allows registered users to login.
+Our mobile application allows registered users to log in.
 
 #### Verify Email & Verify Password
 These method works as their names suggest. They verify the users' email and the password. If the credentials are valid, then the users are allowed to continue using the app.
@@ -49,8 +48,9 @@ This method is accessed by the course coordinator; it allows the course coordina
 
 #### Sign out
 This method is accessible to all the users of the mobile application. It allows them to log out from the mobile app. 
+***
 
-### Logical View [Classes]
+### Logical View [How the intents interact]
 The MidYearRegistration platform is divided into layers based on the N-tier architecture. It has three main layers, namely: the Client/Presentation layer, the Business Layer and the Technical Services Layers.
 ![](https://github.com/Team-Brogrammers/Diagrams/blob/master/ClassDiagram.png)
 
@@ -86,18 +86,16 @@ This class enables the coordinator to take a picture of a student's  concession 
 
 #### CoordinatorUploadPdf
 This class enables the coordinator to select the converted pdf from CoordinatorUploadActivity, and saves the pdf to the repository
+***
 
 ### Process View
 ![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20Diagram%20final4.png)
-
 This section is described with the help of our user stories that are listed under our project on taiga.io
 
 #### Login Page
-
 This view allows users to login with their registered email and password into the application. If the user is a coordinator they are sent to View Accessions Page or if they are a student, they are sent to Student Upload page. It provides a link to the signup page for unregistered users and it also provides an option to recover password for registered users who happen to forget their passwords.
 
 #### Signup Page
-
 This view enables unregistered users to create an account using their email and password, and they indicate whether they are a student or a coordinator with a use of a checkbox. After successfully registering, the user is sent to View Accession page if they a coordinator and Student upload if they are a student.
 
 #### Student Menu
@@ -107,39 +105,31 @@ This page provides a UI for student users to view menu options from which they c
 This page provides a UI for coordinator users to view menu options from which they can select whichever item suites their need at the time
 
 #### Add Concession Page
-
 This view enables students to convert their form which is initially in a form of an image into a PDF file which is then saved to the internal storage of their device. The student is then sent to the Submit Concession form view with a click of a next button. The student can logout of the app from this view.
 
 #### Submit Concession Form Page
-
 This view enables a student to select the PDF file that is created from the Add Concession view. It also provides a preview of the PDF file. The view enables a student to send their PDF to the database to be viewed by the coordinator.
 
 #### View Concessions 
-
 This page shows the coordinator a list of available concessions from students.
 
 #### View specific concession
-
 This page provides a UI for viewing a specific concession form.
 
 #### Add Edit courses
-
 This page enables the coordinator to edit or add courses they are coordinating.
-
 The coordinator can view available concession requests from students on this page. It provides the student number along with the concession form of the student. The coordinator can logout of the app from this view.
 
 #### Coordinator Upload
-
 This view enables Coordinator to convert their form which is initially in a form of an image into a PDF file which is then saved to the internal storage of their device. 
 
 #### Coordinator PDF Upload
-
 This view enables the Coordinator to select the PDF file that is created from the Coordinator Upload view. It then enables the coordinator to send their response to the database to be viewed by the coordinator.
+***
 
 ### Implementation View
 The component diagram below shows the interfaces that the firebase server provides to the application and how each class in the application is dependent on them.
 
 ![](https://github.com/Team-Brogrammers/Diagrams/blob/master/ImplementationViewwxxx.png)
-
 The application features one main package and other packages are imported with the assistance of Gradle. For more 
 information view the source code and file structure
