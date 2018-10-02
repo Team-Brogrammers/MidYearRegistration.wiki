@@ -53,7 +53,7 @@ This method is accessible to all the users of the mobile application. It allows 
 
 ### Logical View [How the intents interact]
 The MidYearRegistration platform is divided into layers based on the N-tier architecture. It has three main layers, namely: the Client/Presentation layer, the Business Layer and the Technical Services Layers.
-![](https://github.com/Team-Brogrammers/Diagrams/blob/master/ClassDiagram.png)
+![classDiagram.png](https://github.com/Team-Brogrammers/Diagrams/blob/master/classDiagram.png)
 
 #### LoginActivity
 provides a UI that enables the user to sign into the system through various methods.
