@@ -21,12 +21,12 @@ The course coordinator is now able to add and update courses which they're respo
 ## "4+1" View model
 
 ### Deployment View
-![Deployment.png](https://github.com/Team-Brogrammers/Diagrams/blob/master/Deployment.png)
+Our mobile application is deployed on Android OS (SDK versions 22 - 27). The app communicates with the Firebase server in order to perform authentication, access the database, and all the necessary files.
 
-Our mobile application is deployed on Android OS (SDK versions 22 - 27). The app communicates with the Firebase server in order to perform authentication, access the database, and access the necessary files. 
+![Deployment.png](https://github.com/Team-Brogrammers/Diagrams/blob/master/Deployment.png) 
 
 ### Logical View [User Stories]
-The diagram above shows how our mobile application is decomposed into its constituent modules. These modules help us understand the functionality of the subsystem. This diagram is illustrated using the "Use Cases"
+The diagram below shows how our mobile application is decomposed into its constituent modules. These modules help us understand the functionality of the subsystem. This diagram is illustrated using the "Use Cases"
 ![Logical View](https://github.com/Team-Brogrammers/Diagrams/blob/master/Logical%20view.png)
 
 #### New Account
@@ -86,12 +86,12 @@ This class enables the user[coordinator] to view a student's concession request 
 This class enables the coordinator to take a picture of a student's  concession form and convert it to a pdf form
 
 #### CoordinatorUploadPdf
-This class enables the coordinator to select the converted pdf from CoordinatorUploadActivity, and saves the pdf to the repository
+This class enables the coordinator to select the converted pdf from CoordinatorUploadActivity and saves the pdf to the repository
 ***
 
 ### Process View
-![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20Diagram%20final7.png)
 This section is described with the help of our user stories that are listed under our project on taiga.io
+![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20Diagram%20final7.png)
 
 #### Login Page
 This view allows users to login with their registered email and password into the application. If the user is a coordinator they are sent to View Accessions Page or if they are a student, they are sent to Student Upload page. It provides a link to the signup page for unregistered users and it also provides an option to recover password for registered users who happen to forget their passwords.
