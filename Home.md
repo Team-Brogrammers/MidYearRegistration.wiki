@@ -60,7 +60,7 @@ This method allows the student to read additional messages that have been sent b
 This method allows the coordinator to respond to complicated student requests with a short text message containing further instructions to the student.
 
 #### Email Notification of Concession Request
-The method allows the coordinator to get notifications when a student sends a request for the course they are the coordinator for, so that they can review the request.
+The method allows the coordinator to get notifications when a student sends a request for the course they are the coordinator for so that they can review the request.
 
 #### Email Response to the Student
 This method allows the student to receive email notifications when the coordinator responds to the request upon considering it so that they know whether their request was accepted or rejected.
@@ -69,7 +69,7 @@ This method allows the student to receive email notifications when the coordinat
 This method is accessible to all the users of the mobile application. It allows them to log out from the mobile app. 
 ***
 
-### Logical View [How the intents interact]
+### Logical View [How the intents from each class interact]
 The MidYearRegistration platform is divided into layers based on the N-tier architecture. It has three main layers, namely: the Client/Presentation layer, the Business Layer and the Technical Services Layers.
 ![classDiagram.png](https://github.com/Team-Brogrammers/Diagrams/blob/master/Classdiagram.png)
 
@@ -92,7 +92,7 @@ Provides a UI for coordinator users to view menu options from which they can sel
 This class enables the student to upload or take a picture of their concession form, convert it to a pdf
 
 #### UploadActivity
-This class enbles the user to select the converted pdf from StudentUpload, and then sends it to the database
+This class enables the user to select the converted pdf from StudentUpload, and then sends it to the database
 
 #### MainActivity
 This class provides the UI to view a list of all concessions submitted by students
@@ -105,6 +105,13 @@ This class enables the coordinator to take a picture of a student's  concession 
 
 #### CoordinatorUploadPdf
 This class enables the coordinator to select the converted pdf from CoordinatorUploadActivity and saves the pdf to the repository
+
+#### StudentsConcessionActivity
+This class displays a list view of all the relevant concession that the student has uploaded 
+
+#### StudentsViewConcessionActivity
+This class enables the student to view their concession response from the coordinator in more detail
+
 ***
 
 ### Process View
