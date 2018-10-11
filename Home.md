@@ -50,19 +50,19 @@ This method is only accessed by the student. It allows the student to add their 
 #### View Concessions
 This method is accessed by the course coordinator; it allows the course coordinator to view the concessions that were previously given to the student if there are any.
 
-### Add Comments to Concession Response
+#### Add Comments to Concession Response
 This method allows the coordinator to add an additional message when uploading the student's concession form after making a decision to register them or not. It explains the reason behind the decision.
 
-### Read Additional Messages
+#### Read Additional Messages
 This method allows the student to read additional messages that have been sent by the coordinator with the concession response if there is any so that they understand the decision better.
 
-### Respond to Complicated Requests
+#### Respond to Complicated Requests
 This method allows the coordinator to respond to complicated student requests with a short text message containing further instructions to the student.
 
-### Email Notification of Concession Request
+#### Email Notification of Concession Request
 The method allows the coordinator to get notifications when a student sends a request for the course they are the coordinator for, so that they can review the request.
 
-### Email Response to the Student
+#### Email Response to the Student
 This method allows the student to receive email notifications when the coordinator responds to the request upon considering it so that they know whether their request was accepted or rejected.
 
 #### Sign out
