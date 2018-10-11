@@ -16,6 +16,9 @@ After a successful login, students will be taken to a view that allows them to u
 In this updated version of our mobile application, we have the following features: 
 Users are can only use wits validated emails to create an account to use the application. Users now also have an improved UI for accessing available options using the cycle menu.
 The course coordinator is now able to add and update courses which they're responsible for. Students can now take a picture of their concession forms and upload it to the repository as a request to be registered for a particular course. The coordinator then views all those concessions. Thus the student can now successfully apply for the concession. The coordinator can also upload a student's concession form so that they can access it anytime they want.
+
+### Version 1.2
+In this version release of our mobile application, we have added new features that make the life of both the student and the coordinator easier. The coordinator can now receive an email notification every time a student submits a concession request for a course that the coordinator is coordinating. The student can also now receive an email notification every time a coordinator responds to their concession request for the course the student wants to register for. Lastly, the coordinator can now decide to send just a message for all concession that needs further information or is not properly done and they can comment on concessions they've approved. On the other hand, students can view those comments from the coordinator when the view the response. 
 ***
 
 ## "4+1" View model
