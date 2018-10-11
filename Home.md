@@ -27,6 +27,14 @@ In this version release of our mobile application, we have added new features th
 Our mobile application is deployed on Android OS (SDK versions 22 - 27). The app communicates with the Firebase server in order to perform authentication, access the database, and all the necessary files.
 
 ![Deployment.png](https://github.com/Team-Brogrammers/Diagrams/blob/master/Deployment.png) 
+***
+
+### Implementation View
+The component diagram below shows the interfaces that the firebase server provides to the application and how each class in the application is dependent on them.
+
+![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Implementationn.png)
+The application features one main package and other packages are imported with the assistance of Gradle. For more 
+information view the source code and file structure
 
 ### Logical View [User Stories]
 The diagram below shows how our mobile application is decomposed into its constituent modules. These modules help us understand the functionality of the subsystem. This diagram is illustrated using the "Use Cases"
@@ -155,10 +163,3 @@ This view enables Coordinator to convert their form which is initially in a form
 #### Coordinator PDF Upload
 This view enables the Coordinator to select the PDF file that is created from the Coordinator Upload view. It then enables the coordinator to send their response to the database to be viewed by the coordinator.
 ***
-
-### Implementation View
-The component diagram below shows the interfaces that the firebase server provides to the application and how each class in the application is dependent on them.
-
-![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Implementationn.png)
-The application features one main package and other packages are imported with the assistance of Gradle. For more 
-information view the source code and file structure
