@@ -18,7 +18,7 @@ Users are can only use wits validated emails to create an account to use the app
 The course coordinator is now able to add and update courses which they're responsible for. Students can now take a picture of their concession forms and upload it to the repository as a request to be registered for a particular course. The coordinator then views all those concessions. Thus the student can now successfully apply for the concession. The coordinator can also upload a student's concession form so that they can access it anytime they want.
 
 ### Version 1.2
-In this version release of our mobile application, we have added new features that make the life of both the student and the coordinator easier. The coordinator can now receive an email notification every time a student submits a concession request for a course that the coordinator is coordinating. The student can also now receive an email notification every time a coordinator responds to their concession request for the course the student wants to register for. Lastly, the coordinator can now decide to send just a message for all concession that needs further information or is not properly done and they can comment on concessions they've approved. On the other hand, students can view those comments from the coordinator when the view the response.
+In this version release of our mobile application, we have added new features that make the life of both the student and the coordinator easier. The coordinator can now receive an email notification every time a student submits a concession request for a course that the coordinator is coordinating. The student can also now receive an email notification every time a coordinator responds to their concession request for the course the student wants to register for. Lastly, the coordinator can now decide to send just a message for all concession that needs further information or is not properly done and they can comment on concessions they've approved. On the other hand, students can view those comments from the coordinator when the view the response. 
 ***
 
 ## "4+1" View model
@@ -49,6 +49,21 @@ This method is only accessed by the student. It allows the student to add their 
 
 #### View Concessions
 This method is accessed by the course coordinator; it allows the course coordinator to view the concessions that were previously given to the student if there are any.
+
+### Add Comments to Concession Response
+This method allows the coordinator to add an additional message when uploading the student's concession form after making a decision to register them or not. It explains the reason behind the decision.
+
+### Read Additional Messages
+This method allows the student to read additional messages that have been sent by the coordinator with the concession response if there is any so that they understand the decision better.
+
+### Respond to Complicated Requests
+This method allows the coordinator to respond to complicated student requests with a short text message containing further instructions to the student.
+
+### Email Notification of Concession Request
+The method allows the coordinator to get notifications when a student sends a request for the course they are the coordinator for, so that they can review the request.
+
+### Email Response to the Student
+This method allows the student to receive email notifications when the coordinator responds to the request upon considering it so that they know whether their request was accepted or rejected.
 
 #### Sign out
 This method is accessible to all the users of the mobile application. It allows them to log out from the mobile app. 
@@ -94,7 +109,7 @@ This class enables the coordinator to select the converted pdf from CoordinatorU
 
 ### Process View
 This section is described with the help of our user stories that are listed under our project on taiga.io
-![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20Diagram%20final9.png)
+![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20Diagram%20final8.png)
 
 #### Login Page
 This view allows users to login with their registered email and password into the application. If the user is a coordinator they are sent to View Accessions Page or if they are a student, they are sent to Student Upload page. It provides a link to the signup page for unregistered users and it also provides an option to recover password for registered users who happen to forget their passwords.
