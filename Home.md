@@ -91,7 +91,7 @@ This class enables the coordinator to select the converted pdf from CoordinatorU
 
 ### Process View
 This section is described with the help of our user stories that are listed under our project on taiga.io
-![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20Diagram%20final7.png)
+![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20Diagram%20final8.png)
 
 #### Login Page
 This view allows users to login with their registered email and password into the application. If the user is a coordinator they are sent to View Accessions Page or if they are a student, they are sent to Student Upload page. It provides a link to the signup page for unregistered users and it also provides an option to recover password for registered users who happen to forget their passwords.
@@ -110,6 +110,9 @@ This view enables students to convert their form which is initially in a form of
 
 #### Submit Concession Form Page
 This view enables a student to select the PDF file that is created from the Add Concession view. It also provides a preview of the PDF file. The view enables a student to send their PDF to the database to be viewed by the coordinator.
+
+#### View Coordinator response 
+This page shows the student a list of available responses from the coordinator.
 
 #### View Concessions 
 This page shows the coordinator a list of available concessions from students.
