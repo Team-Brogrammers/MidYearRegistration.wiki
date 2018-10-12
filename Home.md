@@ -32,7 +32,7 @@ Our mobile application is deployed on Android OS (SDK versions 22 - 27). The app
 ### Implementation View
 The component diagram below shows the interfaces that the firebase server provides to the application and how each class in the application is dependent on them.
 
-![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Implementationn.png)
+![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Implementationnn.png)
 The application features one main package and other packages are imported with the assistance of Gradle. For more 
 information view the source code and file structure
 
