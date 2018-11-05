@@ -98,22 +98,16 @@ Provides a UI for student users to view menu options from which they can select 
 Provides a UI for coordinator users to view menu options from which they can select whichever item suites their need at the time
 
 #### StudentUpload
-This class enables the student to upload or take a picture of their concession form, convert it to a pdf
-
-#### UploadActivity
-This class enables the user to select the converted pdf from StudentUpload, and then sends it to the database
+This class enables the student to upload or take a picture of their concession form, convert it to a pdf then send the concession to the database
 
 #### MainActivity
-This class provides the UI to view a list of all concessions submitted by students
+This class provides the UI to view a list of all concessions submitted by students, it contains filters and search box.
 
 #### ViewConcessionActivity
 This class enables the user[coordinator] to view a student's concession request form in detail and download it 
 
 #### CoordinatorUploadActivity
-This class enables the coordinator to take a picture of a student's  concession form and convert it to a pdf form
-
-#### CoordinatorUploadPdf
-This class enables the coordinator to select the converted pdf from CoordinatorUploadActivity and saves the pdf to the repository
+This class enables the Coordinator to upload or take a picture of their concession form, convert it to a pdf then send the concession to the database
 
 #### StudentsConcessionActivity
 This class displays a list view of all the relevant concession that the student has uploaded 
@@ -161,6 +155,7 @@ The coordinator can view available concession requests from students on this pag
 #### Coordinator Upload
 This view enables Coordinator to convert their form which is initially in a form of an image into a PDF file which is then saved to the internal storage of their device. 
 
-#### Coordinator PDF Upload
-This view enables the Coordinator to select the PDF file that is created from the Coordinator Upload view. It then enables the coordinator to send their response to the database to be viewed by the coordinator.
+#### Searchable Activity
+This view returns the results that match search criteria from the mainactivity
+
 ***
