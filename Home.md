@@ -119,7 +119,7 @@ This class enables the student to view their concession response from the coordi
 
 ### Process View
 This section is described with the help of our user stories that are listed under our project on taiga.io
-![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20Diagram%20final10.png)
+![](https://github.com/Team-Brogrammers/Diagrams/blob/master/Process%20View%20Diagram%20final11.png)
 
 #### Login Page
 This view allows users to login with their registered email and password into the application. If the user is a coordinator they are sent to View Accessions Page or if they are a student, they are sent to Student Upload page. It provides a link to the signup page for unregistered users and it also provides an option to recover password for registered users who happen to forget their passwords.
