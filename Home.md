@@ -19,6 +19,9 @@ The course coordinator is now able to add and update courses which they're respo
 
 ### Version 1.2
 In this version release of our mobile application, we have added new features that make the life of both the student and the coordinator easier. The coordinator can now receive an email notification every time a student submits a concession request for a course that the coordinator is coordinating. The student can also now receive an email notification every time a coordinator responds to their concession request for the course the student wants to register for. Lastly, the coordinator can now decide to send just a message for all concession that needs further information or is not properly done and they can comment on concessions they've approved. On the other hand, students can view those comments from the coordinator when the view the response. 
+
+### Version 1.3
+
 ***
 
 ## "4+1" View model
@@ -108,6 +111,9 @@ This class enables the user[coordinator] to view a student's concession request 
 
 #### CoordinatorUploadActivity
 This class enables the Coordinator to upload or take a picture of their concession form, convert it to a pdf then send the concession to the database
+
+#### SearchableActivity
+This view returns the results that match search criteria from the mainactivity
 
 #### StudentsConcessionActivity
 This class displays a list view of all the relevant concession that the student has uploaded 
