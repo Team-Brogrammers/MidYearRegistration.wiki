@@ -38,6 +38,7 @@ information view the source code and file structure
 
 ### Logical View [User Stories]
 The diagram below shows how our mobile application is decomposed into its constituent modules. These modules help us understand the functionality of the subsystem. This diagram is illustrated using the "Use Cases"
+
 ![Logical View](https://github.com/Team-Brogrammers/Diagrams/blob/master/Logical%20view.png)
 
 #### New Account
