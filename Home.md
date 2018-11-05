@@ -133,11 +133,8 @@ This page provides a UI for student users to view menu options from which they c
 #### Coordinator Menu
 This page provides a UI for coordinator users to view menu options from which they can select whichever item suites their need at the time
 
-#### Add Concession Page
-This view enables students to convert their form which is initially in a form of an image into a PDF file which is then saved to the internal storage of their device. The student is then sent to the Submit Concession form view with a click of a next button. The student can logout of the app from this view.
-
-#### Submit Concession Form Page
-This view enables a student to select the PDF file that is created from the Add Concession view. It also provides a preview of the PDF file. The view enables a student to send their PDF to the database to be viewed by the coordinator.
+#### Student Upload
+This class enables the student to upload or take a picture of their concession form, convert it to a pdf then send the concession to the database
 
 #### View Coordinator response 
 This page shows the student a list of available responses from the coordinator.
