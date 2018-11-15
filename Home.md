@@ -162,3 +162,11 @@ This view enables Coordinator to convert their form which is initially in a form
 This view returns the results that match search criteria from the mainactivity
 
 ***
+
+### App State Diagram
+This diagram describes the process of submitting a concession using our app.
+![App State Diagram](https://github.com/Team-Brogrammers/Diagrams/blob/master/AppStateDiagram.png)
+
+The process starts when a student submits an application for mid-term registration. The relevant coordinator is notified and reviews the application. If all requirements are met, the coordinator will accept the application. In this case the student will be notified that their application was successful. If some requirements are not met, the coordinator will reject the application, optionally giving instructions to the student that could lead to the application being accepted. If further instructions were given, the student must follow those instructions before resubmitting their application, otherwise the application should not be resubmitted. 
+
+***
