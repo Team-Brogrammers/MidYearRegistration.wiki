@@ -24,6 +24,7 @@ In this version release of our mobile application, we have added new features th
 In this version release of our Mid Year Registration application, we have made some big changes the functionality and user experience of the application. Our new features are the search option for the coordinator to search the concessions and see the results with the number of search results displayed after every search(the coordinator can search by student number or course code), we also have filter feature which allows the user(student and coordinator) to group the concessions by whether they're accepted or rejected or pending. With regards to UX design, the coordinator no longer has to go through the tedious process of uploading a student's concession but can now upload a concession in one simple step(the same applies for the student). We also no longer allow the user to enter the course code for which they're submitting their concession, rather we allow them to pick a course from a list view, to ensure consistency. We've changed the UX for allowing the coordinator to pick or view courses they want to coordinate, such that the coordinator can only choose from courses that don't have a coordinator, once a course has a coordinator then it is no longer made available to the rest of the coordinators until the current coordinator stops coordinating that course. Lastly, If the user is using the application and there's no internet connection, we notify them to check their internet connection.
 
 ### Version 1.4
+
 ***
 
 ## "4+1" View model
@@ -37,7 +38,7 @@ Our mobile application is deployed on Android OS (SDK versions 22 - 27). The app
 ### Implementation View
 The component diagram below shows the interfaces that the firebase server provides to the application and how each class in the application is dependent on them.
 
-![](https://github.com/Team-Brogrammers/Diagrams/blob/master/ComponentDiag.png)
+![](https://github.com/Team-Brogrammers/Diagrams/blob/master/ImplDiag.png)
 The application features one main package and other packages are imported with the assistance of Gradle. For more 
 information view the source code and file structure
 
