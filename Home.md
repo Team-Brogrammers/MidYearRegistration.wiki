@@ -174,6 +174,7 @@ The process starts when a student submits an application for mid-term registrati
 
 ### Automation of user experience using Robo Test
 This diagram displays a high-level view of our application by automating the user experience.
+The Robot behaves as a user and is given an apk file of the application to install on its operating system, and then it tries to use the application without being given any other information about how to use the application. Below is an output of the Robot's experience 
 ![App State Diagram](https://github.com/Team-Brogrammers/Diagrams/blob/master/Robo%20Test.png)
 
 ***
